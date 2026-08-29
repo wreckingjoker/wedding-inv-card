@@ -10,7 +10,7 @@ export function EventDetails() {
   return (
     <section className="mx-auto max-w-3xl px-6 py-14">
       <Reveal className="text-center">
-        <p className="text-[0.65rem] tracking-[0.35em] text-accent uppercase">
+        <p className="text-sm font-semibold tracking-[0.25em] text-accent uppercase sm:text-base">
           The Details
         </p>
         <div className="gold-divider mx-auto mt-3 w-12" />

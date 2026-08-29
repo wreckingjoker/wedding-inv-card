@@ -5,7 +5,7 @@ export function OurStory() {
   return (
     <section className="mx-auto max-w-lg px-6 py-14 text-center">
       <Reveal>
-        <p className="text-[0.65rem] tracking-[0.35em] text-accent uppercase">
+        <p className="text-sm font-semibold tracking-[0.25em] text-accent uppercase sm:text-base">
           Our Story
         </p>
         <div className="gold-divider mx-auto mt-3 w-12" />

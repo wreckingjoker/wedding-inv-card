@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, Jost } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "@/components/ui/sonner";
+import SplashCursor from "@/components/ui/splash-cursor";
 import { coupleData } from "@/lib/couple-data";
 
 const cormorant = Cormorant_Garamond({
@@ -31,6 +32,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col">
         {children}
         <Toaster position="top-center" richColors />
+        <SplashCursor
+          DENSITY_DISSIPATION={1.2}
+          PRESSURE={0.3}
+          COLOR_UPDATE_SPEED={14}
+          RAINBOW_MODE={false}
+          COLOR="#ffd561"
+        />
       </body>
     </html>
   );
