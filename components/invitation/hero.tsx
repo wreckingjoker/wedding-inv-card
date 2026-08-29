@@ -4,10 +4,12 @@ import Image from "next/image"
 import { motion } from "framer-motion"
 
 import { coupleData } from "@/lib/couple-data"
+import { CornerSparkles } from "@/components/invitation/sparkles"
 
 export function Hero() {
   return (
-    <section className="flex flex-col items-center px-6 pt-16 pb-10 text-center sm:pt-24">
+    <section className="relative flex flex-col items-center px-6 pt-16 pb-10 text-center sm:pt-24">
+      <CornerSparkles />
       <motion.div
         initial={{ opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}
